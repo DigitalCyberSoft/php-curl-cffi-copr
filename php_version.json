@@ -9,9 +9,9 @@
       "zendver": "20240924"
     },
     "rawhide": {
-      "version": "8.5.13",
-      "zendver": "20250925"
+      "version": "8.6.0",
+      "zendver": "20261112"
     }
   },
-  "last_checked": "2026-12-08T01:18:34Z"
+  "last_checked": "2026-12-08T17:41:46Z"
 }
